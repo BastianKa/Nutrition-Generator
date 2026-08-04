@@ -744,4 +744,3 @@ class NutritionApp {
 }
 
 document.addEventListener('DOMContentLoaded', () => new NutritionApp());
-village
