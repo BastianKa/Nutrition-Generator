@@ -116,4 +116,9 @@ No installation or dependencies required.
 
 ## License
 
-Proprietary — All rights reserved. This project is not licensed for reuse, redistribution, or modification without explicit permission.
+This project is licensed under the **MIT License** with the **Commons Clause** condition — see the [LICENSE](LICENSE) file for details.
+
+- **Allowed:** Free use, modification, and distribution for personal or internal business purposes (e.g., generating nutrition tables for your own storefront).
+- **Not allowed:** Selling the software, offering it as a hosted service (SaaS), or providing paid consulting/support services based primarily on its functionality.
+
+*Disclaimer: This tool is provided "as is" without warranty of any kind. Users are responsible for verifying the legal accuracy and compliance of generated nutrition labels before publishing.*
